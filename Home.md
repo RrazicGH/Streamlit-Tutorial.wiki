@@ -29,7 +29,7 @@
  → コンテンツの表示領域を整理するための機能
  |ウィジェット名|機能|使用例|
  |------|------|------|
- |sidebar|コンテンツをメイン画面の左側（側面）に配置する|st.sidebar.selectbox("計算方法", ['足し算', '掛け算'])|
+ |sidebar()|コンテンツをメイン画面の左側（側面）に配置する|st.sidebar.selectbox("計算方法", ['足し算', '掛け算'])|
  |columns()|コンテンツを水平に並べて配置する|col1, col2 = st.columns(2)<br>with col1:<br>   st.header("左側")<br>with col2:<br>    st.header("右側")|
  |expander()|コンテンツを隠したり表示したりという風に表示できる|with st.expander(クリックで開閉):<br>    st.write("このテキストは隠れています。")|
 
